@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Портфолио — Соломон Исакбаев</title><style>
+@media print{.pdflink{display:none}}
+@page{size:A4;margin:14mm}
+body{font:11pt/1.45 "Segoe UI",sans-serif;color:#16181d;margin:0}
+h1{font-size:22pt;margin:0}h2{font-size:14pt;margin:0 0 6px;border-bottom:2px solid #16181d;padding-bottom:3px}
+p{margin:4px 0}ul{margin:4px 0;padding-left:18px}.sub{color:#555}
+section{margin-top:16px;break-inside:avoid}.page{break-before:page;margin-top:0}
+.flow{background:#f1f2f4;padding:7px 10px;border-radius:6px;font-weight:600;margin:6px 0}
+.row{display:flex;gap:12px;margin-top:8px;align-items:flex-start}img{border-radius:6px;display:block}
+.crop img{width:100%}
+@media screen{body{max-width:820px;margin:0 auto;padding:16px}img{max-width:100%;height:auto}.page{margin-top:28px}.row{flex-wrap:wrap}.row img{min-width:240px}.row p{flex:1;min-width:200px}}
+</style></head><body>
+<h1>Соломон Исакбаев</h1>
+<p class="pdflink"><a href="portfolio.pdf">Скачать PDF</a></p>
+<p class="sub">ИИ-автоматизация · Бишкек · проекты с июня 2026 · контакты — в отклике на hh</p>
+<p>Строю рабочие инструменты с ИИ и довожу их до ежедневного использования. Код пишу вместе с Claude Code: я разбираю процесс, ставлю задачу, проверяю результат и дорабатываю.</p>
+<section><h2>1. Telegram-ассистент: голос и фото → записи в базе</h2>
+<div class="flow">Голосовое, текст или фото в Telegram → распознавание → ИИ разбирает → запись в трекер → ответ «что записал»</div>
+<ul>
+<li>Голосовые распознаёт Whisper прямо на компьютере.</li>
+<li>По фото еды, этикетки или экрана весов ИИ (Claude) сам вносит данные.</li>
+<li>Бот сам напоминает по правилам; отдельная задача Windows перезапускает его при сбое.</li>
+<li>Ошибку можно исправить следующим сообщением.</li>
+</ul>
+<p><b>Для вас:</b> тот же принцип — голосовое из WhatsApp заполняет рабочую таблицу, фотоотчёт уходит в ПланФикс.</p>
+<div class="row"><img src="robot.png" style="width:55%"><p class="sub">Голосовая версия «Соломончик»: слушает, отвечает голосом, передаёт задачу ИИ-исполнителю. Задача выполняется за 6–8 секунд.</p></div>
+</section>
+<section class="page"><h2>2. Веб-приложение учёта с распознаванием фото</h2>
+<div class="flow">Фото или фраза → сервер Cloudflare → Gemini → расчёт → подтверждение одной кнопкой → база</div>
+<ul>
+<li>Работает в интернете: <a href="https://solomon-tracker.web.app">solomon-tracker.web.app</a> (чужой человек видит пустые данные).</li>
+<li>Синхронизация телефона и компьютера (Firebase), ставится как приложение.</li>
+<li>С июля 2026 — более 200 сохранённых версий в GitHub.</li>
+</ul>
+<div class="row"><img src="food.png" style="width:38%"><p class="sub">Экран питания с кнопкой «Фото / голос». На снимке пустые данные.</p></div>
+</section>
+<section class="page"><h2>3. Конвейер из ИИ-агентов для видео</h2>
+<div class="flow">Идея → сценарий → раскадровка → съёмка → нарезка кодом → правка вручную → монтаж кодом → проверка</div>
+<ul>
+<li>У каждого агента своя роль и инструкция; простые задачи идут на дешёвые модели.</li>
+<li>Простой ролик монтируется ИИ за 12–18 минут.</li>
+<li>Интеграции: DaVinci Resolve, Telegram, телефон.</li>
+</ul>
+<div class="crop"><img src="team.png"></div>
+</section>
+<section><h2>Сайты в интернете (можно открыть сейчас)</h2>
+<ul>
+<li><a href="https://solomon-tracker.web.app">solomon-tracker.web.app</a> — приложение учёта: еда, привычки, деньги, цели.</li>
+<li><a href="https://spor-100-video.web.app">spor-100-video.web.app</a> — сайт-соревнование: таймер, общий счётчик в реальном времени, код участника проверяет база.</li>
+<li><a href="https://solomonkun-hub.github.io/mbti-test/">Тест личности MBTI</a> — 32 вопроса, результат сразу.</li>
+</ul>
+<img src="spor.png" style="width:75%"></section>
+<section><h2>Инструменты</h2>
+<p>LLM и промптинг (Claude, Gemini) · API · Telegram-боты · распознавание речи и изображений · Claude Code · Firebase · Cloudflare Workers · GitHub · Windows, планировщик задач</p>
+<p class="sub">С ПланФиксом, WhatsApp Business API и n8n пока не работал — готов освоить на первых задачах. Код проектов закрыт (в нём личные данные), покажу на собеседовании с экрана.</p>
+</section></body></html>
